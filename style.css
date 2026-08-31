@@ -1,0 +1,1053 @@
+/* =========================
+RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+font-family: "Montserrat", sans-serif;
+background: #090909;
+color: #fff;
+line-height: 1.6;
+}
+
+a {
+text-decoration: none;
+color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+font-family: inherit;
+}
+
+.container {
+width: 90%;
+max-width: 1180px;
+margin: auto;
+}
+
+.section {
+padding: 110px 0;
+}
+
+/* =========================
+HEADER
+========================= */
+
+.header {
+position: fixed;
+width: 100%;
+height: 78px;
+top: 0;
+left: 0;
+z-index: 1000;
+background: rgba(9,9,9,0.88);
+backdrop-filter: blur(12px);
+border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.nav-container {
+height: 78px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+
+.logo {
+font-family: "Poppins", sans-serif;
+font-size: 24px;
+font-weight: 900;
+letter-spacing: 3px;
+}
+
+.logo span {
+color: #e5a62a;
+font-size: 10px;
+vertical-align: top;
+}
+
+.nav {
+display: flex;
+align-items: center;
+gap: 22px;
+}
+
+.nav a {
+color: #bdbdbd;
+font-size: 9px;
+font-weight: 800;
+text-transform: uppercase;
+letter-spacing: 1px;
+transition: 0.3s;
+}
+
+.nav a:hover {
+color: #e5a62a;
+}
+
+.nav-btn {
+background: #e5a62a;
+color: #090909 !important;
+padding: 12px 19px;
+border-radius: 4px;
+}
+
+.menu-btn {
+display: none;
+border: none;
+background: none;
+color: white;
+font-size: 27px;
+cursor: pointer;
+}
+
+/* =========================
+HERO
+========================= */
+
+.hero {
+height: 100vh;
+min-height: 680px;
+position: relative;
+display: flex;
+align-items: center;
+overflow: hidden;
+}
+
+.hero-background {
+position: absolute;
+inset: 0;
+background:
+radial-gradient(circle at 70% 30%, #49351b 0, #17120c 30%, #090909 65%);
+}
+
+.hero-overlay {
+position: absolute;
+inset: 0;
+background: linear-gradient(
+90deg,
+rgba(0,0,0,0.95),
+rgba(0,0,0,0.55),
+rgba(0,0,0,0.2)
+);
+}
+
+.hero-content {
+position: relative;
+z-index: 2;
+max-width: 800px;
+}
+
+.hero-label,
+.section-label {
+color: #e5a62a;
+font-size: 9px;
+letter-spacing: 4px;
+font-weight: 800;
+}
+
+.hero h1 {
+font-family: "Poppins", sans-serif;
+font-size: clamp(55px, 9vw, 105px);
+line-height: 0.95;
+letter-spacing: -5px;
+margin: 22px 0;
+}
+
+.hero h1 span {
+color: #e5a62a;
+display: block;
+}
+
+.hero p {
+max-width: 590px;
+color: #c3c3c3;
+font-size: 13px;
+margin-bottom: 32px;
+}
+
+.hero-buttons {
+display: flex;
+gap: 12px;
+flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+padding: 15px 23px;
+border-radius: 4px;
+font-size: 9px;
+font-weight: 800;
+text-transform: uppercase;
+transition: 0.3s;
+}
+
+.primary-btn {
+background: #e5a62a;
+color: #090909;
+}
+
+.primary-btn:hover {
+transform: translateY(-3px);
+}
+
+.secondary-btn {
+border: 1px solid #555;
+color: white;
+}
+
+.secondary-btn:hover {
+border-color: #e5a62a;
+color: #e5a62a;
+}
+
+.hero-social {
+display: flex;
+gap: 25px;
+margin-top: 55px;
+}
+
+.hero-social a {
+color: #858585;
+font-size: 8px;
+font-weight: 800;
+text-transform: uppercase;
+letter-spacing: 2px;
+}
+
+.hero-social a:hover {
+color: #e5a62a;
+}
+
+.scroll-indicator {
+position: absolute;
+right: 5%;
+bottom: 35px;
+color: #777;
+font-size: 8px;
+letter-spacing: 3px;
+writing-mode: vertical-rl;
+}
+
+/* =========================
+ARTIST
+========================= */
+
+.artist {
+background: #111;
+}
+
+.artist-grid {
+display: grid;
+grid-template-columns: 0.9fr 1.1fr;
+gap: 100px;
+align-items: center;
+}
+
+.artist-image {
+position: relative;
+}
+
+.artist-photo {
+height: 500px;
+border-radius: 2px;
+background:
+linear-gradient(145deg, #2b2b2b, #151515);
+display: grid;
+place-items: center;
+font-size: 160px;
+}
+
+.artist-badge {
+position: absolute;
+right: -35px;
+bottom: 35px;
+width: 125px;
+height: 125px;
+background: #e5a62a;
+color: #090909;
+display: flex;
+flex-direction: column;
+justify-content: center;
+padding-left: 20px;
+}
+
+.artist-badge strong {
+font-family: "Poppins", sans-serif;
+font-size: 32px;
+}
+
+.artist-badge span {
+font-size: 7px;
+font-weight: 900;
+letter-spacing: 1px;
+}
+
+.artist-content h2 {
+font-family: "Poppins", sans-serif;
+font-size: 53px;
+line-height: 1.05;
+margin: 15px 0 25px;
+}
+
+.artist-content h2 span {
+color: #e5a62a;
+}
+
+.artist-content > p {
+color: #999;
+font-size: 11px;
+margin-bottom: 14px;
+max-width: 580px;
+}
+
+.artist-info {
+display: flex;
+gap: 45px;
+margin-top: 35px;
+}
+
+.artist-info div {
+display: flex;
+flex-direction: column;
+}
+
+.artist-info strong {
+color: #e5a62a;
+font-size: 9px;
+}
+
+.artist-info span {
+color: white;
+font-size: 10px;
+font-weight: 700;
+text-transform: uppercase;
+margin-top: 5px;
+}
+
+/* =========================
+SECTION HEADING
+========================= */
+
+.section-heading {
+margin-bottom: 55px;
+}
+
+.section-heading h2 {
+font-family: "Poppins", sans-serif;
+font-size: 53px;
+line-height: 1;
+margin: 13px 0;
+}
+
+.section-heading p {
+color: #858585;
+font-size: 11px;
+}
+
+/* =========================
+MUSIC
+========================= */
+
+.music {
+background: #090909;
+}
+
+.music-list {
+border-top: 1px solid #292929;
+}
+
+.song {
+min-height: 85px;
+border-bottom: 1px solid #292929;
+display: grid;
+grid-template-columns: 50px 50px 1fr 70px;
+align-items: center;
+position: relative;
+gap: 12px;
+transition: 0.3s;
+}
+
+.song:hover {
+background: #111;
+}
+
+.play-btn {
+width: 40px;
+height: 40px;
+border-radius: 50%;
+border: 1px solid #555;
+background: transparent;
+color: white;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.play-btn:hover,
+.play-btn.playing {
+background: #e5a62a;
+color: #090909;
+border-color: #e5a62a;
+}
+
+.song-number {
+color: #555;
+font-size: 9px;
+}
+
+.song-info h3 {
+font-family: "Poppins", sans-serif;
+font-size: 14px;
+}
+
+.song-info span {
+color: #666;
+font-size: 7px;
+letter-spacing: 1px;
+}
+
+.song-duration {
+color: #777;
+font-size: 9px;
+}
+
+.song-progress {
+position: absolute;
+bottom: -1px;
+left: 0;
+width: 0;
+height: 2px;
+background: #e5a62a;
+transition: width 0.2s linear;
+}
+
+.streaming {
+display: flex;
+align-items: center;
+gap: 25px;
+margin-top: 35px;
+flex-wrap: wrap;
+}
+
+.streaming span {
+color: #555;
+font-size: 7px;
+letter-spacing: 2px;
+font-weight: 800;
+}
+
+.streaming a {
+color: #aaa;
+font-size: 9px;
+font-weight: 700;
+}
+
+.streaming a:hover {
+color: #e5a62a;
+}
+
+/* =========================
+EVENTS
+========================= */
+
+.events {
+background: #111;
+}
+
+.events-list {
+border-top: 1px solid #2a2a2a;
+}
+
+.event {
+min-height: 120px;
+display: grid;
+grid-template-columns: 110px 1fr auto;
+align-items: center;
+gap: 30px;
+border-bottom: 1px solid #2a2a2a;
+}
+
+.event-date {
+text-align: center;
+border-right: 1px solid #333;
+padding-right: 25px;
+}
+
+.event-date strong {
+display: block;
+font-family: "Poppins", sans-serif;
+font-size: 42px;
+line-height: 1;
+}
+
+.event-date span {
+color: #e5a62a;
+font-size: 8px;
+font-weight: 900;
+}
+
+.event-info > span {
+color: #e5a62a;
+font-size: 7px;
+font-weight: 800;
+letter-spacing: 2px;
+}
+
+.event-info h3 {
+font-family: "Poppins", sans-serif;
+font-size: 21px;
+margin: 3px 0;
+}
+
+.event-info p {
+color: #777;
+font-size: 9px;
+}
+
+.event-btn {
+border: 1px solid #444;
+padding: 11px 15px;
+color: #aaa;
+font-size: 8px;
+font-weight: 800;
+text-transform: uppercase;
+}
+
+.event-btn:hover {
+border-color: #e5a62a;
+color: #e5a62a;
+}
+
+/* =========================
+GALLERY
+========================= */
+
+.gallery {
+background: #090909;
+}
+
+.gallery-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 12px;
+}
+
+.gallery-item {
+height: 240px;
+display: grid;
+place-items: center;
+align-content: center;
+gap: 10px;
+font-size: 65px;
+position: relative;
+transition: 0.3s;
+overflow: hidden;
+}
+
+.gallery-item:hover {
+transform: scale(1.02);
+}
+
+.gallery-item span {
+font-size: 8px;
+font-weight: 800;
+letter-spacing: 2px;
+text-transform: uppercase;
+}
+
+.item-1 {
+background: #292219;
+}
+
+.item-2 {
+background: #1f2529;
+}
+
+.item-3 {
+background: #2b211e;
+}
+
+.item-4 {
+background: #202020;
+}
+
+.item-5 {
+background: #24211b;
+}
+
+.item-6 {
+background: #29231b;
+}
+
+/* =========================
+VIDEOS
+========================= */
+
+.videos {
+background: #111;
+}
+
+.video-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+}
+
+.video-card {
+background: #181818;
+}
+
+.video-thumbnail {
+height: 200px;
+display: grid;
+place-items: center;
+background: #252525;
+color: #e5a62a;
+font-size: 40px;
+}
+
+.video-content {
+padding: 22px;
+}
+
+.video-content span {
+color: #e5a62a;
+font-size: 7px;
+letter-spacing: 2px;
+font-weight: 800;
+}
+
+.video-content h3 {
+font-family: "Poppins", sans-serif;
+font-size: 16px;
+margin: 8px 0 15px;
+}
+
+.video-content a {
+color: #aaa;
+font-size: 8px;
+font-weight: 800;
+}
+
+.video-content a:hover {
+color: #e5a62a;
+}
+
+/* =========================
+BOOKING
+========================= */
+
+.booking {
+background: #e5a62a;
+color: #090909;
+}
+
+.booking-grid {
+display: grid;
+grid-template-columns: 1fr 0.8fr;
+gap: 100px;
+align-items: center;
+}
+
+.booking-content .section-label {
+color: #090909;
+}
+
+.booking-content h2 {
+font-family: "Poppins", sans-serif;
+font-size: 55px;
+line-height: 1;
+margin: 15px 0 25px;
+}
+
+.booking-content h2 span {
+display: block;
+}
+
+.booking-content > p {
+max-width: 520px;
+font-size: 12px;
+}
+
+.booking-features {
+margin-top: 30px;
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 15px;
+}
+
+.booking-features div {
+font-size: 9px;
+font-weight: 800;
+}
+
+.booking-features span {
+margin-right: 6px;
+}
+
+.booking-form {
+background: #090909;
+color: white;
+padding: 35px;
+border-radius: 3px;
+}
+
+.booking-form h3 {
+font-family: "Poppins", sans-serif;
+font-size: 22px;
+margin-bottom: 20px;
+}
+
+.form-group {
+margin-bottom: 14px;
+}
+
+.form-group label {
+display: block;
+font-size: 7px;
+letter-spacing: 1px;
+font-weight: 800;
+text-transform: uppercase;
+margin-bottom: 6px;
+color: #aaa;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+width: 100%;
+border: 1px solid #333;
+background: #151515;
+color: white;
+padding: 11px;
+border-radius: 3px;
+outline: none;
+font-size: 9px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+border-color: #e5a62a;
+}
+
+.submit-btn {
+width: 100%;
+border: none;
+background: #e5a62a;
+color: #090909;
+padding: 14px;
+cursor: pointer;
+border-radius: 3px;
+font-size: 8px;
+font-weight: 900;
+text-transform: uppercase;
+}
+
+/* =========================
+CONTACT
+========================= */
+
+.contact {
+background: #090909;
+text-align: center;
+}
+
+.contact-content {
+max-width: 700px;
+}
+
+.contact h2 {
+font-family: "Poppins", sans-serif;
+font-size: 65px;
+margin: 10px 0;
+}
+
+.contact p {
+color: #777;
+font-size: 11px;
+}
+
+.contact-links {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 30px;
+margin-top: 30px;
+}
+
+.contact-links a {
+color: #aaa;
+font-size: 9px;
+font-weight: 700;
+}
+
+.contact-links a:hover {
+color: #e5a62a;
+}
+
+/* =========================
+FOOTER
+========================= */
+
+.footer {
+background: #050505;
+border-top: 1px solid #202020;
+padding-top: 45px;
+}
+
+.footer-main {
+display: flex;
+justify-content: space-between;
+gap: 30px;
+padding-bottom: 40px;
+}
+
+.footer-main p {
+color: #666;
+font-size: 9px;
+margin-top: 10px;
+}
+
+.footer-links {
+display: flex;
+gap: 25px;
+align-items: center;
+flex-wrap: wrap;
+}
+
+.footer-links a {
+color: #777;
+font-size: 8px;
+text-transform: uppercase;
+font-weight: 800;
+}
+
+.footer-links a:hover {
+color: #e5a62a;
+}
+
+.footer-bottom {
+border-top: 1px solid #1b1b1b;
+text-align: center;
+padding: 20px;
+}
+
+.footer-bottom p {
+color: #555;
+font-size: 7px;
+}
+
+/* =========================
+WHATSAPP
+========================= */
+
+.whatsapp {
+position: fixed;
+right: 20px;
+bottom: 20px;
+width: 54px;
+height: 54px;
+display: grid;
+place-items: center;
+background: #25d366;
+color: white;
+border-radius: 50%;
+font-size: 25px;
+z-index: 999;
+box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+transition: 0.3s;
+}
+
+.whatsapp:hover {
+transform: scale(1.1);
+}
+
+/* =========================
+TOP BUTTON
+========================= */
+
+.top-btn {
+position: fixed;
+right: 20px;
+bottom: 90px;
+width: 40px;
+height: 40px;
+border: 1px solid #333;
+background: #151515;
+color: white;
+cursor: pointer;
+opacity: 0;
+visibility: hidden;
+transition: 0.3s;
+z-index: 998;
+}
+
+.top-btn.show {
+opacity: 1;
+visibility: visible;
+}
+
+/* =========================
+RESPONSIVE
+========================= */
+
+@media (max-width: 1000px) {
+
+
+.menu-btn {
+    display: block;
+}
+
+.nav {
+    position: absolute;
+    top: 78px;
+    left: 0;
+    width: 100%;
+    background: #090909;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 25px;
+    gap: 17px;
+    border-bottom: 1px solid #222;
+}
+
+.nav.active {
+    display: flex;
+}
+
+.artist-grid,
+.booking-grid {
+    grid-template-columns: 1fr;
+}
+
+.artist-image {
+    max-width: 550px;
+    margin: auto;
+}
+
+.video-grid {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+
+}
+
+@media (max-width: 650px) {
+
+
+.section {
+    padding: 80px 0;
+}
+
+.hero h1 {
+    font-size: 55px;
+    letter-spacing: -3px;
+}
+
+.hero-social {
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.artist-content h2,
+.section-heading h2 {
+    font-size: 40px;
+}
+
+.artist-photo {
+    height: 350px;
+    font-size: 110px;
+}
+
+.artist-badge {
+    right: 10px;
+}
+
+.event {
+    grid-template-columns: 75px 1fr;
+    gap: 15px;
+    padding: 20px 0;
+}
+
+.event-date {
+    padding-right: 15px;
+}
+
+.event-date strong {
+    font-size: 30px;
+}
+
+.event-btn {
+    grid-column: 2;
+    width: fit-content;
+}
+
+.video-grid,
+.gallery-grid {
+    grid-template-columns: 1fr;
+}
+
+.booking-content h2 {
+    font-size: 42px;
+}
+
+.booking-features {
+    grid-template-columns: 1fr;
+}
+
+.contact h2 {
+    font-size: 48px;
+}
+
+.footer-main {
+    flex-direction: column;
+}
+
+.song {
+    grid-template-columns: 45px 35px 1fr 45px;
+}
+
+}
+
+@media (max-width: 420px) {
+
+
+.hero h1 {
+    font-size: 45px;
+}
+
+.hero-buttons {
+    flex-direction: column;
+}
+
+.hero-buttons a {
+    text-align: center;
+}
+
+.streaming {
+    gap: 15px;
+}
+
+.booking-form {
+    padding: 23px;
+}
+
+
+}
